@@ -12,9 +12,9 @@ public class validpar {
         return stack.isEmpty();
     }
     public static void main(String[] args) {
-        String str = "()[]{}";
+        String str = "[{()}]";
         boolean ans = isValid(str);
-        String s = "()[]{}}";
+        String s = "([{]})";
         boolean t = isValid(s);
         System.out.println(ans+ " \n" + t );
     }

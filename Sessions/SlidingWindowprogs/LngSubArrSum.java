@@ -1,6 +1,17 @@
 package Sessions.SlidingWindowprogs;
 public class LngSubArrSum {
     //Longest Subarray with Sum<=K
+//     The efficient one i think so.
+//     while (r < n) {
+//     curr += a.get(r);
+//     while (curr > s && l <= r) {
+//         curr -= a.get(l);
+//         l++;
+//     }
+//     max = Math.max(max, r - l + 1);
+//     r++;
+// }
+
     public static void main(String[] args) {
         int arr[]={3,5,4,2,1,6,3,2};
         int k=12,max=0;
@@ -12,7 +23,7 @@ public class LngSubArrSum {
                 curr-=arr[l];
                 l++;
             }
-            if(curr==k){
+            if(curr<=k){
                 max=Math.max(max,r-l+1);
             }
             r++;
