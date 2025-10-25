@@ -17,9 +17,38 @@ public class Twosum {
         return false;
     }
     public static void main(String[] args) {
-        int[] arr={3,6,7,13,24,56,86};
-        int target=63;
+        int[] arr={-1,-2,-3,-4,-5};
+        int target=-8;
         boolean ans=is2sum(arr,target);
         System.out.println(ans);
     }
+
+
+    // public static int closestSum(int[] arr, int target) {
+    //     Arrays.sort(arr); // make sure array is sorted
+
+    //     int left = 0;
+    //     int right = arr.length - 1;
+    //     int closestSum = arr[left] + arr[right];
+
+    //     while (left < right) {
+    //         int sum = arr[left] + arr[right];
+
+    //         // Update closestSum if needed
+    //         if (Math.abs(sum - target) < Math.abs(closestSum - target)) {
+    //             closestSum = sum;
+    //         }
+
+    //         // Move pointers
+    //         if (sum < target) {
+    //             left++;
+    //         } else if (sum > target) {
+    //             right--;
+    //         } else {
+    //             return sum; // exact match
+    //         }
+    //     }
+
+    //     return closestSum;
+    // }
 }

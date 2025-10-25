@@ -1,7 +1,7 @@
 package Sessions.SlidingWindowprogs;
 import java.util.HashMap;
 
-public class LngSubArrSumEqlk {
+public class LngSubArrSumEqlk { //we are finding the max len of sub arr with sum=k
     public static void main(String[] args) {
         HashMap<Integer, Integer> mp = new HashMap<>();
         int arr[]={10,5,2,7,1,-10};
@@ -20,5 +20,8 @@ public class LngSubArrSumEqlk {
             }
         }
         System.out.println(max);
+        for(int i=0;i<max;i++){
+            System.out.print(arr[i]+" ");
+        }
     }
 }

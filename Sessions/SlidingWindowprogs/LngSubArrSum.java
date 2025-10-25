@@ -20,7 +20,7 @@ public class LngSubArrSum {
         while(r<n){
             curr+=arr[r];
             if(curr>k){
-                curr-=arr[l];
+                curr=curr-arr[l];
                 l++;
             }
             if(curr<=k){

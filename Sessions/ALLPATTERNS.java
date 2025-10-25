@@ -1,5 +1,5 @@
 package Sessions;
-public class Patterns1 {
+public class ALLPATTERNS {
     public static void main(String[] args) {
         int n=5;
         for(int i=0;i<n;i++){

@@ -1,0 +1,118 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "GroupAnagram",
+            "request": "launch",
+            "mainClass": "Sessions.HashMaps.GroupAnagram",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "practice1",
+            "request": "launch",
+            "mainClass": "practice1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "parcnt",
+            "request": "launch",
+            "mainClass": "parcnt",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "practice",
+            "request": "launch",
+            "mainClass": "practice",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "MyClass1",
+            "request": "launch",
+            "mainClass": "Sessions.Recurssion.MyClass1",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Intersecof2Lists",
+            "request": "launch",
+            "mainClass": "Intersecof2Lists",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "delNthNodefrmEnd",
+            "request": "launch",
+            "mainClass": "delNthNodefrmEnd",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "nthNodefromEnd",
+            "request": "launch",
+            "mainClass": "nthNodefromEnd",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "CntSubArrSumEqltoK",
+            "request": "launch",
+            "mainClass": "CntSubArrSumEqltoK",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "CntSubArrSumEqlK",
+            "request": "launch",
+            "mainClass": "CntSubArrSumEqlK",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "LngSubArrSumEqlk",
+            "request": "launch",
+            "mainClass": "Sessions.SlidingWindowprogs.LngSubArrSumEqlk",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "NextPermutations",
+            "request": "launch",
+            "mainClass": "NextPermutations",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Progs",
+            "request": "launch",
+            "mainClass": "Progs",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "Basicll",
+            "request": "launch",
+            "mainClass": "Basicll"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "InsertEx",
+            "request": "launch",
+            "mainClass": "WiproData/com.wipro.InsertEx",
+            "projectName": "WiproData"
+        }
+    ]
+}

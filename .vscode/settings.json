@@ -1,10 +1,11 @@
 {
-    "java.project.sourcePaths": [""],
+    "java.project.sourcePaths": ["Sessions"],
     "java.configuration.runtimes": [
         {
-            "name": "JavaSE-17",
-            "path": "C:\\Program Files\\Java\\jdk-17",
+            "name": "JavaSE-21",
+            "path": "C:\\Program Files\\Java\\jdk-21",
             "default": true
         }
-    ]
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
 }

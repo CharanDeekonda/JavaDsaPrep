@@ -4,7 +4,6 @@ import java.util.*;
 public class InsertEx {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
 		try {
 		Class.forName("oracle.jbc.driver.OracleDriver");
 		Connection con=DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:XE","charan","charan");
